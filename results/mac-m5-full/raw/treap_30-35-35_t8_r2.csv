@@ -1,0 +1,2 @@
+structure,threads,workload,duration_requested_s,warmup_s,elapsed_s,prefill,seed,run_id,contains_attempts,contains_successes,insert_attempts,insert_successes,remove_attempts,remove_successes,completed_operations,mops,final_size,cache_misses_scoped,cache_misses_scoped_per_million
+treap,8,30-35-35,10,0,10.000060709,500000,42,2,931609,324351,1085788,708650,1085302,377413,3102699,0.310268016394,831237,,

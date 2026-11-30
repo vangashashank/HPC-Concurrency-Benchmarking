@@ -1,0 +1,34 @@
+{
+  "structures": [
+    "bst",
+    "avl",
+    "treap",
+    "skiplist"
+  ],
+  "workloads": [
+    "100-0-0"
+  ],
+  "threads": [
+    1
+  ],
+  "repetitions": 1,
+  "duration_s": 0.1,
+  "prefill": 500000,
+  "warmup_s": 0,
+  "seed": 42,
+  "planned_runs": 4,
+  "platform": "Linux-7.0.12-linuxkit-aarch64-with",
+  "cpu_model": "aarch64 (implementer 0x61, part 0x000)",
+  "logical_cpus": 10,
+  "build_type": "Release",
+  "compiler": "/usr/bin/c++",
+  "compiler_flags": "-O3 -DNDEBUG",
+  "benchmark_compile_command": "/usr/bin/c++  -I/project/include -O3 -DNDEBUG -std=c++23 -o CMakeFiles/benchmark.dir/src/Benchmark.cpp.o -c /project/src/Benchmark.cpp",
+  "perf_stat_present": true,
+  "perf_available": false,
+  "perf_probe_error": "",
+  "perf_version": "perf version 6.11.3",
+  "perf_stat_scope": "whole process, including prefill and validation",
+  "scoped_counter": "Linux perf_event_open per worker; excludes kernel and hypervisor; empty if unavailable",
+  "compiler_version": "c++ (Alpine 14.2.0) 14.2.0"
+}

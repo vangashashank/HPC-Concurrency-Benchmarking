@@ -1,0 +1,5 @@
+structure,threads,workload,duration_requested_s,warmup_s,elapsed_s,prefill,seed,run_id,contains_attempts,contains_successes,insert_attempts,insert_successes,remove_attempts,remove_successes,completed_operations,mops,final_size,cache_misses_scoped,cache_misses_scoped_per_million,perf_stat_cache_misses_whole_process,perf_stat_cache_misses_whole_process_per_million,raw_file,perf_log
+bst,1,100-0-0,0.1,0,0.10003875,500000,42,1,336445,84262,0,0,0,0,336445,3.36314678062,500000,,,,,raw/bst_100-0-0_t1_r1.csv,perf/bst_100-0-0_t1_r1.log
+avl,1,100-0-0,0.1,0,0.100055542,500000,42,1,462236,115838,0,0,0,0,462236,4.61979407398,500000,,,,,raw/avl_100-0-0_t1_r1.csv,perf/avl_100-0-0_t1_r1.log
+treap,1,100-0-0,0.1,0,0.100037375,500000,42,1,164459,41147,0,0,0,0,164459,1.64397556413,500000,,,,,raw/treap_100-0-0_t1_r1.csv,perf/treap_100-0-0_t1_r1.log
+skiplist,1,100-0-0,0.1,0,0.100044166,500000,42,1,121670,30392,0,0,0,0,121670,1.21616286951,500000,,,,,raw/skiplist_100-0-0_t1_r1.csv,perf/skiplist_100-0-0_t1_r1.log

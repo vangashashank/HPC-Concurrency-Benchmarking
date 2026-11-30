@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" viewBox="0 0 900 560">
+<rect width="100%" height="100%" fill="white"/>
+<text x="90" y="30" font-family="sans-serif" font-size="22" font-weight="bold">Workload 50-25-25</text>
+<line x1="90" y1="470.00" x2="670" y2="470.00" stroke="#ddd"/>
+<text x="80" y="475.00" text-anchor="end" font-family="sans-serif" font-size="12">0</text>
+<line x1="90" y1="388.00" x2="670" y2="388.00" stroke="#ddd"/>
+<text x="80" y="393.00" text-anchor="end" font-family="sans-serif" font-size="12">1.16</text>
+<line x1="90" y1="306.00" x2="670" y2="306.00" stroke="#ddd"/>
+<text x="80" y="311.00" text-anchor="end" font-family="sans-serif" font-size="12">2.31</text>
+<line x1="90" y1="224.00" x2="670" y2="224.00" stroke="#ddd"/>
+<text x="80" y="229.00" text-anchor="end" font-family="sans-serif" font-size="12">3.47</text>
+<line x1="90" y1="142.00" x2="670" y2="142.00" stroke="#ddd"/>
+<text x="80" y="147.00" text-anchor="end" font-family="sans-serif" font-size="12">4.62</text>
+<line x1="90" y1="60.00" x2="670" y2="60.00" stroke="#ddd"/>
+<text x="80" y="65.00" text-anchor="end" font-family="sans-serif" font-size="12">5.78</text>
+<line x1="90.00" y1="60" x2="90.00" y2="470" stroke="#eee"/>
+<text x="90.00" y="492" text-anchor="middle" font-family="sans-serif" font-size="12">1</text>
+<line x1="128.67" y1="60" x2="128.67" y2="470" stroke="#eee"/>
+<text x="128.67" y="492" text-anchor="middle" font-family="sans-serif" font-size="12">2</text>
+<line x1="206.00" y1="60" x2="206.00" y2="470" stroke="#eee"/>
+<text x="206.00" y="492" text-anchor="middle" font-family="sans-serif" font-size="12">4</text>
+<line x1="283.33" y1="60" x2="283.33" y2="470" stroke="#eee"/>
+<text x="283.33" y="492" text-anchor="middle" font-family="sans-serif" font-size="12">6</text>
+<line x1="360.67" y1="60" x2="360.67" y2="470" stroke="#eee"/>
+<text x="360.67" y="492" text-anchor="middle" font-family="sans-serif" font-size="12">8</text>
+<line x1="438.00" y1="60" x2="438.00" y2="470" stroke="#eee"/>
+<text x="438.00" y="492" text-anchor="middle" font-family="sans-serif" font-size="12">10</text>
+<line x1="515.33" y1="60" x2="515.33" y2="470" stroke="#eee"/>
+<text x="515.33" y="492" text-anchor="middle" font-family="sans-serif" font-size="12">12</text>
+<line x1="592.67" y1="60" x2="592.67" y2="470" stroke="#eee"/>
+<text x="592.67" y="492" text-anchor="middle" font-family="sans-serif" font-size="12">14</text>
+<line x1="670.00" y1="60" x2="670.00" y2="470" stroke="#eee"/>
+<text x="670.00" y="492" text-anchor="middle" font-family="sans-serif" font-size="12">16</text>
+<line x1="90" y1="470" x2="670" y2="470" stroke="#222"/>
+<line x1="90" y1="60" x2="90" y2="470" stroke="#222"/>
+<text x="380.0" y="525" text-anchor="middle" font-family="sans-serif" font-size="15">Threads</text>
+<text x="24" y="265.0" transform="rotate(-90 24 265.0)" text-anchor="middle" font-family="sans-serif" font-size="15">Throughput (MOPS)</text>
+<polyline points="90.00,127.81 128.67,341.56 206.00,394.71 283.33,433.06 360.67,443.22 438.00,443.00 515.33,441.91 592.67,440.76 670.00,440.98" fill="none" stroke="#2563eb" stroke-width="3"/>
+<circle cx="90.00" cy="127.81" r="4" fill="#2563eb"/>
+<circle cx="128.67" cy="341.56" r="4" fill="#2563eb"/>
+<circle cx="206.00" cy="394.71" r="4" fill="#2563eb"/>
+<circle cx="283.33" cy="433.06" r="4" fill="#2563eb"/>
+<circle cx="360.67" cy="443.22" r="4" fill="#2563eb"/>
+<circle cx="438.00" cy="443.00" r="4" fill="#2563eb"/>
+<circle cx="515.33" cy="441.91" r="4" fill="#2563eb"/>
+<circle cx="592.67" cy="440.76" r="4" fill="#2563eb"/>
+<circle cx="670.00" cy="440.98" r="4" fill="#2563eb"/>
+<line x1="700" y1="85" x2="725" y2="85" stroke="#2563eb" stroke-width="3"/>
+<text x="735" y="90" font-family="sans-serif" font-size="14">bst</text>
+<polyline points="90.00,97.27 128.67,327.58 206.00,385.75 283.33,430.02 360.67,440.66 438.00,441.00 515.33,440.62 592.67,440.01 670.00,440.33" fill="none" stroke="#dc2626" stroke-width="3"/>
+<circle cx="90.00" cy="97.27" r="4" fill="#dc2626"/>
+<circle cx="128.67" cy="327.58" r="4" fill="#dc2626"/>
+<circle cx="206.00" cy="385.75" r="4" fill="#dc2626"/>
+<circle cx="283.33" cy="430.02" r="4" fill="#dc2626"/>
+<circle cx="360.67" cy="440.66" r="4" fill="#dc2626"/>
+<circle cx="438.00" cy="441.00" r="4" fill="#dc2626"/>
+<circle cx="515.33" cy="440.62" r="4" fill="#dc2626"/>
+<circle cx="592.67" cy="440.01" r="4" fill="#dc2626"/>
+<circle cx="670.00" cy="440.33" r="4" fill="#dc2626"/>
+<line x1="700" y1="113" x2="725" y2="113" stroke="#dc2626" stroke-width="3"/>
+<text x="735" y="118" font-family="sans-serif" font-size="14">avl</text>
+<polyline points="90.00,205.82 128.67,363.48 206.00,412.88 283.33,440.45 360.67,446.65 438.00,448.16 515.33,446.87 592.67,446.41 670.00,447.09" fill="none" stroke="#16a34a" stroke-width="3"/>
+<circle cx="90.00" cy="205.82" r="4" fill="#16a34a"/>
+<circle cx="128.67" cy="363.48" r="4" fill="#16a34a"/>
+<circle cx="206.00" cy="412.88" r="4" fill="#16a34a"/>
+<circle cx="283.33" cy="440.45" r="4" fill="#16a34a"/>
+<circle cx="360.67" cy="446.65" r="4" fill="#16a34a"/>
+<circle cx="438.00" cy="448.16" r="4" fill="#16a34a"/>
+<circle cx="515.33" cy="446.87" r="4" fill="#16a34a"/>
+<circle cx="592.67" cy="446.41" r="4" fill="#16a34a"/>
+<circle cx="670.00" cy="447.09" r="4" fill="#16a34a"/>
+<line x1="700" y1="141" x2="725" y2="141" stroke="#16a34a" stroke-width="3"/>
+<text x="735" y="146" font-family="sans-serif" font-size="14">treap</text>
+<polyline points="90.00,347.59 128.67,408.42 206.00,432.07 283.33,449.34 360.67,453.15 438.00,453.72 515.33,453.88 592.67,454.77 670.00,454.89" fill="none" stroke="#9333ea" stroke-width="3"/>
+<circle cx="90.00" cy="347.59" r="4" fill="#9333ea"/>
+<circle cx="128.67" cy="408.42" r="4" fill="#9333ea"/>
+<circle cx="206.00" cy="432.07" r="4" fill="#9333ea"/>
+<circle cx="283.33" cy="449.34" r="4" fill="#9333ea"/>
+<circle cx="360.67" cy="453.15" r="4" fill="#9333ea"/>
+<circle cx="438.00" cy="453.72" r="4" fill="#9333ea"/>
+<circle cx="515.33" cy="453.88" r="4" fill="#9333ea"/>
+<circle cx="592.67" cy="454.77" r="4" fill="#9333ea"/>
+<circle cx="670.00" cy="454.89" r="4" fill="#9333ea"/>
+<line x1="700" y1="169" x2="725" y2="169" stroke="#9333ea" stroke-width="3"/>
+<text x="735" y="174" font-family="sans-serif" font-size="14">skiplist</text>
+</svg>

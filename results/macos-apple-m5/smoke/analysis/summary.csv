@@ -1,0 +1,9 @@
+structure,workload,threads,repetitions,mean_mops,sd_mops,mean_cache_misses_per_million,valid_cache_runs,cache_scope,speedup_vs_one_thread
+avl,90-9-1,1,1,10.170807098,0.0,,0,unavailable_on_macos,1.0
+avl,90-9-1,4,1,1.64567446974,0.0,,0,unavailable_on_macos,0.16180372451106734
+bst,90-9-1,1,1,7.27663911528,0.0,,0,unavailable_on_macos,1.0
+bst,90-9-1,4,1,1.40920089441,0.0,,0,unavailable_on_macos,0.19366095694520025
+skiplist,90-9-1,1,1,4.75960508231,0.0,,0,unavailable_on_macos,1.0
+skiplist,90-9-1,4,1,1.10594333873,0.0,,0,unavailable_on_macos,0.23236031553131453
+treap,90-9-1,1,1,6.90533935435,0.0,,0,unavailable_on_macos,1.0
+treap,90-9-1,4,1,1.34132763508,0.0,,0,unavailable_on_macos,0.19424499886961158

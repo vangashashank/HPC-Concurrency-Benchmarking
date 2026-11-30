@@ -1,0 +1,2 @@
+structure,threads,workload,duration_requested_s,warmup_s,elapsed_s,prefill,seed,run_id,contains_attempts,contains_successes,insert_attempts,insert_successes,remove_attempts,remove_successes,completed_operations,mops,final_size,cache_misses_scoped,cache_misses_scoped_per_million,perf_stat_cache_misses_whole_process,perf_stat_cache_misses_whole_process_per_million,raw_file,perf_log
+bst,1,50-25-25,0.1,0,0.100032334,1000,42,1,401775,19239,200999,191484,201324,9550,804098,8.03838086993,182934,,,,,raw/bst_50-25-25_t1_r1.csv,perf/bst_50-25-25_t1_r1.log

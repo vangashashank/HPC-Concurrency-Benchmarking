@@ -1,0 +1,40 @@
+# Build outputs
+/build/
+/build-*/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+Testing/
+*.o
+*.obj
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Python and editor files
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+*.swp
+*~
+*.tmp
+
+# Local credentials and packaged duplicates
+.env
+.env.*
+*.pem
+*.key
+id_rsa
+id_ed25519
+*.zip
+
+# Ad hoc experiment outputs (official results/mac-m5-full is tracked)
+/results/one_run.csv
+/results/smoke/
+/results/linux-local/
+/results/slurm/

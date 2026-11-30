@@ -1,0 +1,2 @@
+structure,threads,workload,duration_requested_s,warmup_s,elapsed_s,prefill,seed,run_id,contains_attempts,contains_successes,insert_attempts,insert_successes,remove_attempts,remove_successes,completed_operations,mops,final_size,cache_misses_scoped,cache_misses_scoped_per_million
+avl,12,90-9-1,10,0,10.000068084,500000,42,1,5935673,2056727,594022,388855,65992,22852,6595687,0.659564209423,866003,,

@@ -1,0 +1,49 @@
+{
+  "structures": [
+    "bst",
+    "avl",
+    "treap",
+    "skiplist"
+  ],
+  "workloads": [
+    "100-0-0",
+    "90-9-1",
+    "50-25-25",
+    "30-35-35",
+    "0-50-50"
+  ],
+  "threads": [
+    1,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16
+  ],
+  "repetitions": 5,
+  "duration_s": 10.0,
+  "prefill": 500000,
+  "warmup_s": 0,
+  "seed": 42,
+  "planned_runs": 900,
+  "platform": "macOS-26.5.1-arm64-arm-64bit",
+  "cpu_model": "arm",
+  "logical_cpus": 10,
+  "hostname": "Vangas-MacBook-Air.local",
+  "slurm_job_id": "",
+  "slurm_array_task_id": "",
+  "build_type": "Release",
+  "compiler": "/usr/bin/c++",
+  "compiler_flags": "-O3 -DNDEBUG",
+  "benchmark_compile_command": "/usr/bin/c++  -I/Users/vangashashankgoud/Documents/Codex/2026-11-15/pe/outputs/hpc-assignment-3/include -O3 -DNDEBUG -std=c++23 -arch arm64 -o CMakeFiles/benchmark.dir/src/Benchmark.cpp.o -c /Users/vangashashankgoud/Documents/Codex/2026-11-15/pe/outputs/hpc-assignment-3/src/Benchmark.cpp",
+  "perf_stat_present": false,
+  "perf_available": false,
+  "perf_probe_error": "",
+  "perf_version": "unavailable",
+  "perf_stat_scope": "whole process, including prefill and validation",
+  "scoped_counter": "Linux perf_event_open per worker; excludes kernel and hypervisor; empty if unavailable",
+  "compiler_version": "Apple clang version 21.0.0 (clang-2100.1.1.101)"
+}
